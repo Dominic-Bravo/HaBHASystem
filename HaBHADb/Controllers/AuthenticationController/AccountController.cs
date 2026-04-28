@@ -13,6 +13,7 @@ namespace HaBHAServer.Controllers.AuthenticationController
 {
     [Route("api/[controller]")]
     [ApiController]
+    // test
     public class AccountController : ControllerBase
     {
         private readonly IUserRepository _userRepository;
